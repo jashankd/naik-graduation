@@ -4,12 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Graduation Celebration 2026</title>
-<meta name="description" content="Join us to celebrate a graduation — Saturday, 12 December 2026, 12:00 PM at UNT Stadium, Denton, Texas." />
+<meta name="description" content="Join us to celebrate a graduation — Saturday, 12 December 2026, 12:00 PM at the UNT Coliseum, Denton, Texas." />
 <meta property="og:title" content="You're invited — Graduation Celebration 2026" />
-<meta property="og:description" content="Saturday, 12 December 2026 · 12:00 PM · UNT Stadium, Denton, TX. Tap to RSVP." />
-<!-- After deploying, replace YOUR-SITE.vercel.app with your real address so WhatsApp shows the preview card -->
-<meta property="og:url" content="https://YOUR-SITE.vercel.app/" />
-<meta property="og:image" content="https://YOUR-SITE.vercel.app/og-card.jpg" />
+<meta property="og:description" content="Saturday, 12 December 2026 · 12:00 PM · UNT Coliseum, Denton, TX. Tap to RSVP." />
+<meta property="og:url" content="https://naik-graduation.vercel.app/" />
+<meta property="og:image" content="https://naik-graduation.vercel.app/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:type" content="website" />
@@ -316,7 +315,7 @@
         <div class="quick rv d4">
           <div><b>Sat, 12 Dec</b><span>2026</span></div>
           <div><b>12:00 PM</b><span>Noon</span></div>
-          <div><b>UNT Stadium</b><span>Denton, TX</span></div>
+          <div><b>UNT Coliseum</b><span>Denton, TX</span></div>
         </div>
       </div>
       <div class="portrait rv" id="portrait">
@@ -369,9 +368,9 @@
         <div class="card rv d3">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
           <h3>Where</h3>
-          <p class="big">UNT Stadium</p>
-          <p class="sub">University of North Texas · Denton, Texas</p>
-          <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=DATCU+Stadium+University+of+North+Texas+Denton+TX">Get directions →</a>
+          <p class="big">UNT Coliseum</p>
+          <p class="sub">601 N Texas Blvd, Denton, TX 76201</p>
+          <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=UNT+Coliseum+601+N+Texas+Blvd+Denton+TX+76201">Get directions →</a>
         </div>
       </div>
       <div class="note rv">
@@ -425,7 +424,7 @@
     <form id="form" novalidate>
       <div class="eyebrow">RSVP</div>
       <h3 id="rsvpTitle">We'd love to see you</h3>
-      <p class="hint">Saturday, 12 December 2026 · 12:00 PM · UNT Stadium</p>
+      <p class="hint">Saturday, 12 December 2026 · 12:00 PM · UNT Coliseum</p>
       <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name" /></div>
       <div class="f"><label for="phone">Contact number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+1 (___) ___-____" /></div>
       <div class="f">
@@ -553,7 +552,7 @@ tick(); setInterval(tick, 1000);
 
 /* calendar */
 const title = (CONFIG.graduateName ? CONFIG.graduateName + "'s " : '') + 'Graduation Ceremony';
-const loc = 'UNT Stadium (DATCU Stadium), University of North Texas, Denton, TX';
+const loc = 'UNT Coliseum, 601 N Texas Blvd, Denton, TX 76201';
 const descr = 'Graduation ceremony at 12:00 PM. Lunch venue and further plans will be shared on the day of graduation.';
 const fmt = d => new Date(d).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
 $('#gcal').href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${fmt(CONFIG.eventStart)}/${fmt(CONFIG.eventEnd)}&location=${encodeURIComponent(loc)}&details=${encodeURIComponent(descr)}`;
@@ -568,7 +567,7 @@ $('#ics').onclick = () => {
 
 /* WhatsApp share — uses this site's own address, with #rsvp so the form opens directly */
 const siteUrl = location.origin + location.pathname;
-const waText = `🎓 You're invited to a Graduation Ceremony!\n\n📅 Saturday, 12 December 2026\n⏰ 12:00 PM (Noon)\n📍 UNT Stadium, Denton, Texas\n🍽️ Lunch venue & further plans will be shared on the day.\n\nPlease RSVP here 👇\n${siteUrl}#rsvp`;
+const waText = `🎓 You're invited to a Graduation Ceremony!\n\n📅 Saturday, 12 December 2026\n⏰ 12:00 PM (Noon)\n📍 UNT Coliseum, 601 N Texas Blvd, Denton, TX 76201\n🍽️ Lunch venue & further plans will be shared on the day.\n\nPlease RSVP here 👇\n${siteUrl}#rsvp`;
 document.querySelectorAll('.wa').forEach(a => a.href = 'https://wa.me/?text=' + encodeURIComponent(waText));
 
 /* modal */
