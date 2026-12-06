@@ -200,12 +200,7 @@
   .rv.in{opacity:1;transform:none}
   .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 
-  /* WhatsApp share — uses this site's own address, with #rsvp so the form opens directly */
-const siteUrl = location.origin + location.pathname;
-const waText = `🎓 You're invited to a Graduation Ceremony!\n\n📅 Saturday, 12 December 2026\n⏰ 12:00 PM (Noon)\n📍 UNT Stadium, Denton, Texas\n🍽️ Lunch venue & further plans will be shared on the day.\n\nPlease RSVP here 👇\n${siteUrl}#rsvp`;
-document.querySelectorAll('.wa').forEach(a => a.href = 'https://wa.me/?text=' + encodeURIComponent(waText));
-
-/* modal */
+  /* modal */
   .modal{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:20px;visibility:hidden;pointer-events:none}
   .modal.open{visibility:visible;pointer-events:auto}
   .scrim{position:absolute;inset:0;background:var(--scrim);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .5s}
@@ -467,7 +462,7 @@ document.querySelectorAll('.wa').forEach(a => a.href = 'https://wa.me/?text=' + 
 const CONFIG = {
   graduateName: "",          // e.g. "Rahul Desai" — leave "" to hide the name line
   degree: "",                // e.g. "Bachelor of Science · University of North Texas"
-  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbyWlVdYN--UIIhBGFWERqyBXR-VxIk7BH8hhXsaYS13_aJdI_PDBaqujLffLmD6cYRM/exec",          // Google Apps Script Web App URL (see README)
+  rsvpEndpoint: "",          // Google Apps Script Web App URL (see README)
   defaultPalette: "sage",    // "sage" (recommended), "ivory", "midnight", "confetti"
   showThemePicker: false,    // set false to lock the site to defaultPalette
   eventStart: "2026-12-12T12:00:00-06:00",
