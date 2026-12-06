@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="sage">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Graduation Celebration 2026</title>
+<meta name="description" content="Join us to celebrate a graduation — Saturday, 12 December 2026, 12:00 PM at UNT Stadium, Denton, Texas." />
+<meta property="og:title" content="You're invited — Graduation Celebration 2026" />
+<meta property="og:description" content="Saturday, 12 December 2026 · 12:00 PM · UNT Stadium, Denton, TX. Tap to RSVP." />
+<!-- After deploying, replace YOUR-SITE.vercel.app with your real address so WhatsApp shows the preview card -->
+<meta property="og:url" content="https://YOUR-SITE.vercel.app/" />
+<meta property="og:image" content="https://YOUR-SITE.vercel.app/og-card.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#f4f1ea" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  /* ===== PALETTES ===== */
+  /* 1. Sage & Gold — recommended: warm ivory, deep sage green (a nod to UNT green), champagne gold */
+  :root,[data-palette=sage]{
+    --bg:#f4f1ea; --g1:rgba(196,212,190,.55); --g2:rgba(232,214,180,.45); --g3:rgba(205,218,200,.5);
+    --surface:#fffdf8; --border:rgba(77,107,87,.16); --ink:#1f2a23; --muted:rgba(31,42,35,.62);
+    --accent:#4d6b57; --label:#a27c3c; --line:rgba(162,124,60,.3);
+    --btn1:#56775f; --btn2:#3f5c49; --btn-ink:#fff; --btn-glow:rgba(63,92,73,.45);
+    --photo:linear-gradient(160deg,#e6ece3 0%,#cfdccb 55%,#b7c9b4 100%);
+    --badge1:#f1dcaa; --badge2:#b98f45; --badge-ink:#1d1a10;
+    --note:linear-gradient(135deg,#eef2ea,#f7f0e2); --input:#fff; --seg:#e9eee5;
+    --nav:rgba(244,241,234,.85); --scrim:rgba(40,50,40,.3); --shadow:rgba(50,70,55,.28);
+    --spark:162,124,60; --sheet:linear-gradient(180deg,#fffdf8,#f5f2ea);
+  }
+  /* 2. Ivory & Gold — subtle */
+  [data-palette=ivory]{
+    --bg:#fbf7f0; --g1:rgba(233,206,170,.55); --g2:rgba(240,214,205,.45); --g3:rgba(225,210,180,.5);
+    --surface:#fff; --border:rgba(168,128,64,.16); --ink:#2e2720; --muted:rgba(46,39,32,.62);
+    --accent:#a8803f; --label:#a8803f; --line:rgba(168,128,64,.28);
+    --btn1:#c9a463; --btn2:#a8803f; --btn-ink:#fff; --btn-glow:rgba(168,128,64,.5);
+    --photo:linear-gradient(160deg,#faf4e8 0%,#efe3cd 60%,#e2d0b0 100%);
+    --badge1:#f1dcaa; --badge2:#b98f45; --badge-ink:#1d1a10;
+    --note:linear-gradient(135deg,#fbefe6,#f7efe0); --input:#fff; --seg:#f4ecdf;
+    --nav:rgba(251,247,240,.85); --scrim:rgba(70,55,35,.28); --shadow:rgba(110,80,40,.3);
+    --spark:190,150,85; --sheet:linear-gradient(180deg,#fffdf9,#fbf5ea);
+  }
+  /* 3. Midnight — dark */
+  [data-palette=midnight]{
+    --bg:#0c1a15; --g1:rgba(47,122,85,.35); --g2:rgba(226,198,140,.08); --g3:rgba(47,122,85,.22);
+    --surface:rgba(255,255,255,.045); --border:rgba(226,198,140,.16); --ink:#f5efe2; --muted:rgba(245,239,226,.62);
+    --accent:#e2c68c; --label:#e2c68c; --line:rgba(226,198,140,.28);
+    --btn1:#e2c68c; --btn2:#c9a45c; --btn-ink:#1b1a12; --btn-glow:rgba(226,198,140,.45);
+    --photo:radial-gradient(120% 90% at 50% 15%,#2e5a46 0%,#183a2c 55%,#0f271e 100%);
+    --badge1:#f1dcaa; --badge2:#b98f45; --badge-ink:#1d1a10;
+    --note:linear-gradient(135deg,rgba(226,198,140,.13),rgba(226,198,140,.04)); --input:rgba(0,0,0,.22); --seg:rgba(0,0,0,.22);
+    --nav:rgba(12,26,21,.8); --scrim:rgba(0,0,0,.55); --shadow:rgba(0,0,0,.55);
+    --spark:226,198,140; --sheet:linear-gradient(180deg,#143327,#0f251c);
+  }
+  /* 4. Confetti — colourful */
+  [data-palette=confetti]{
+    --bg:#fff7ef; --g1:rgba(255,173,153,.5); --g2:rgba(120,214,210,.4); --g3:rgba(255,213,110,.45);
+    --surface:#fff; --border:rgba(240,100,80,.16); --ink:#24203a; --muted:rgba(36,32,58,.64);
+    --accent:#ef5b4c; --label:#139a96; --line:rgba(19,154,150,.35);
+    --btn1:#ff7a59; --btn2:#ef4f6b; --btn-ink:#fff; --btn-glow:rgba(239,79,107,.45);
+    --photo:linear-gradient(150deg,#ffd36e 0%,#ff9e7a 45%,#7fd3cf 100%);
+    --badge1:#7fe0db; --badge2:#139a96; --badge-ink:#fff;
+    --note:linear-gradient(135deg,#fff0d6,#e5f7f5); --input:#fff; --seg:#fdeee6;
+    --nav:rgba(255,247,239,.86); --scrim:rgba(36,32,58,.32); --shadow:rgba(150,60,60,.25);
+    --spark:239,91,76; --sheet:linear-gradient(180deg,#fff,#fff6ee);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background-color .7s,color .7s}
+  html.theming *,html.theming *::before,html.theming *::after{transition:background .7s,background-color .7s,color .7s,border-color .7s,box-shadow .7s,fill .7s!important}
+  .bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:radial-gradient(1200px 700px at 85% -10%,var(--g1),transparent 60%),
+               radial-gradient(900px 600px at -10% 40%,var(--g2),transparent 60%),
+               radial-gradient(800px 500px at 50% 110%,var(--g3),transparent 60%)}
+  .grain{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.04;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  canvas#sparkles{position:fixed;inset:0;z-index:1;pointer-events:none}
+  main{position:relative;z-index:2}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--label)}
+  .rule{display:flex;align-items:center;justify-content:center;gap:14px}
+  .rule::before,.rule::after{content:"";height:1px;width:48px;background:linear-gradient(90deg,transparent,var(--label))}
+  .rule::after{transform:scaleX(-1)}
+  em{color:var(--accent)}
+
+  #curtain{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;transition:opacity .9s cubic-bezier(.22,1,.36,1),visibility .9s}
+  #curtain.hide{opacity:0;visibility:hidden}
+  #curtain div{font-family:"Cormorant Garamond",serif;font-size:2.4rem;color:var(--accent);letter-spacing:.1em;animation:pulse 1.6s ease infinite}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:16px 0;transition:background .5s,padding .5s}
+  nav.solid{background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:10px 0;border-bottom:1px solid var(--border)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  nav .brand{font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--accent);letter-spacing:.06em;text-decoration:none}
+  nav .right{display:flex;align-items:center;gap:10px}
+
+  .btn{--p:14px 26px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:var(--p);border-radius:999px;border:1px solid transparent;
+       background:linear-gradient(135deg,var(--btn1),var(--btn2));color:var(--btn-ink);font:600 .82rem/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;
+       cursor:pointer;text-decoration:none;transition:transform .4s cubic-bezier(.22,1,.36,1),box-shadow .4s;box-shadow:0 10px 30px -12px var(--btn-glow);-webkit-tap-highlight-color:transparent}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px var(--btn-glow)}
+  .btn:active{transform:scale(.97)}
+  .btn.ghost{background:transparent;color:var(--accent);border-color:var(--accent);box-shadow:none}
+  .btn.sm{--p:10px 18px;font-size:.7rem}
+
+  /* palette picker */
+  .pal{position:relative}
+  .pal-btn{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer;font:500 .78rem Inter,sans-serif;box-shadow:0 6px 20px -12px var(--shadow)}
+  .dots{display:grid;grid-template-columns:repeat(2,9px);gap:3px}
+  .dots i{width:9px;height:9px;border-radius:50%}
+  .pal-menu{position:absolute;right:0;top:50px;width:270px;padding:10px;border-radius:18px;background:var(--surface);border:1px solid var(--border);box-shadow:0 30px 60px -20px var(--shadow);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);opacity:0;transform:translateY(-8px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.22,1,.36,1)}
+  [data-palette=midnight] .pal-menu{background:#132a21}
+  .pal.open .pal-menu{opacity:1;transform:none;pointer-events:auto}
+  .opt{display:flex;align-items:center;gap:12px;width:100%;padding:10px;border-radius:12px;border:1px solid transparent;background:none;color:var(--ink);cursor:pointer;text-align:left;font:inherit}
+  .opt:hover{background:rgba(127,127,127,.08)}
+  .opt[aria-checked=true]{border-color:var(--accent)}
+  .sw{flex:none;width:44px;height:44px;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+  .sw i:first-child{grid-row:span 2}
+  .opt b{display:block;font-size:.88rem;font-weight:600}
+  .opt small{display:block;font-size:.74rem;color:var(--muted)}
+  .rec{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:99px;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:var(--bg);vertical-align:2px}
+
+  /* hero */
+  .hero{min-height:100svh;display:grid;align-items:center;padding:110px 0 60px}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(3.2rem,8vw,6.4rem);line-height:.95;margin:18px 0 10px}
+  .hero .name{font-family:"Cormorant Garamond",serif;font-size:clamp(1.6rem,3.4vw,2.3rem);font-style:italic;margin-bottom:6px}
+  .hero .name span{display:block;font:500 .78rem Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px;font-style:normal}
+  .hero p.lead{color:var(--muted);max-width:30rem;font-size:1.02rem;margin:14px 0 30px}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .quick{display:flex;gap:26px;margin-top:38px}
+  .quick div{border-left:1px solid var(--line);padding-left:14px}
+  .quick b{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:1.35rem}
+  .quick span{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+  .portrait{position:relative;justify-self:center;width:min(420px,100%);aspect-ratio:3/4;will-change:transform}
+  .portrait .frame{position:absolute;inset:0;border-radius:220px 220px 22px 22px;overflow:hidden;background:var(--photo);box-shadow:0 40px 80px -30px var(--shadow),0 0 0 1px var(--line)}
+  .portrait .frame::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 30%,rgba(255,255,255,.35),transparent 70%);mix-blend-mode:soft-light}
+  .portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.06);transition:transform 1.8s cubic-bezier(.22,1,.36,1);display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.18))}
+  .portrait.in img{transform:scale(1)}
+  .portrait .outline{position:absolute;inset:-14px;border:1px solid var(--line);border-radius:234px 234px 30px 30px;pointer-events:none}
+  .badge{position:absolute;left:-26px;bottom:44px;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;
+     background:radial-gradient(circle at 30% 30%,var(--badge1),var(--badge2));color:var(--badge-ink);box-shadow:0 18px 40px -12px var(--shadow);animation:float 6s ease-in-out infinite}
+  .badge strong{font-family:"Cormorant Garamond",serif;font-size:1.9rem;line-height:1;font-weight:600}
+  .badge svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+  .badge text{fill:currentColor}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  section{padding:90px 0}
+  .head{text-align:center;margin-bottom:46px}
+  .head h2,.rsvp-band h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(2.3rem,5vw,3.4rem);line-height:1.05;margin-top:12px}
+
+  .count{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:720px;margin:0 auto}
+  .count .u{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px 8px;text-align:center;box-shadow:0 14px 40px -26px var(--shadow)}
+  .count .n{font-family:"Cormorant Garamond",serif;font-size:clamp(2.4rem,7vw,3.8rem);line-height:1;font-variant-numeric:tabular-nums;display:inline-block}
+  .count .n.tick{animation:tick .6s cubic-bezier(.22,1,.36,1)}
+  @keyframes tick{from{transform:translateY(-8px);opacity:.3}to{transform:none;opacity:1}}
+  .count .l{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+  .count-done{text-align:center;font-family:"Cormorant Garamond",serif;font-size:2rem;color:var(--accent);display:none}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:30px 26px;box-shadow:0 20px 50px -32px var(--shadow);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+  .card:hover{transform:translateY(-4px)}
+  .card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--seg);color:var(--accent);margin-bottom:20px}
+  .card h3{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .card p.big{font-family:"Cormorant Garamond",serif;font-size:1.75rem;line-height:1.15;margin:8px 0 4px}
+  .card p.sub{color:var(--muted);font-size:.92rem}
+  .card a.link{display:inline-flex;gap:6px;margin-top:16px;color:var(--accent);font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+
+  .note{margin:26px auto 0;max-width:820px;display:flex;gap:18px;align-items:flex-start;padding:24px 26px;border-radius:22px;background:var(--note);border:1px dashed var(--line)}
+  .note .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--btn1),var(--btn2));color:var(--btn-ink)}
+  .note h4{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:500;line-height:1.2}
+  .note p{color:var(--muted);font-size:.95rem;margin-top:4px}
+  .cal{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+
+  .rsvp-band{text-align:center}
+  .rsvp-band .box{max-width:780px;margin:0 auto;padding:60px 28px;border-radius:30px;background:var(--surface);border:1px solid var(--border);box-shadow:0 30px 70px -40px var(--shadow);position:relative;overflow:hidden}
+  .rsvp-band .box::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 260px at 50% 0%,var(--g1),transparent 70%);pointer-events:none}
+  .rsvp-band .box>*{position:relative}
+  .rsvp-band p{color:var(--muted);max-width:32rem;margin:10px auto 28px}
+
+  footer{padding:40px 0 60px;text-align:center;color:var(--muted);font-size:.85rem}
+  footer b{display:block;font:500 1.5rem "Cormorant Garamond",serif;color:var(--accent);margin-bottom:6px}
+  footer .welcome{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-style:italic;color:var(--ink)}
+  .promo{width:min(560px,100% - 40px);margin:34px auto 0;display:flex;align-items:center;gap:20px;text-align:left;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--border);box-shadow:0 16px 40px -28px var(--shadow)}
+  .promo strong{display:block;font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-weight:600;color:var(--ink);line-height:1.2}
+  .promo span{display:block;font-size:.86rem;color:var(--muted);margin-top:3px}
+  .promo .btn{flex:none}
+  .powered{margin-top:22px;font-size:.78rem;letter-spacing:.04em}
+  .powered a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+  @media (max-width:520px){.promo{flex-direction:column;text-align:center;gap:14px}}
+
+  .rv{opacity:0;transform:translateY(28px);transition:opacity 1.1s cubic-bezier(.22,1,.36,1),transform 1.1s cubic-bezier(.22,1,.36,1)}
+  .rv.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+  /* WhatsApp share — uses this site's own address, with #rsvp so the form opens directly */
+const siteUrl = location.origin + location.pathname;
+const waText = `🎓 You're invited to a Graduation Ceremony!\n\n📅 Saturday, 12 December 2026\n⏰ 12:00 PM (Noon)\n📍 UNT Stadium, Denton, Texas\n🍽️ Lunch venue & further plans will be shared on the day.\n\nPlease RSVP here 👇\n${siteUrl}#rsvp`;
+document.querySelectorAll('.wa').forEach(a => a.href = 'https://wa.me/?text=' + encodeURIComponent(waText));
+
+/* modal */
+  .modal{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:20px;visibility:hidden;pointer-events:none}
+  .modal.open{visibility:visible;pointer-events:auto}
+  .scrim{position:absolute;inset:0;background:var(--scrim);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .5s}
+  .modal.open .scrim{opacity:1}
+  .sheet{position:relative;width:min(500px,100%);max-height:calc(100svh - 40px);overflow:auto;background:var(--sheet);border:1px solid var(--border);border-radius:28px;padding:34px 28px 28px;
+     box-shadow:0 40px 100px -20px var(--shadow);opacity:0;transform:translateY(40px) scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.22,1,.36,1)}
+  .modal.open .sheet{opacity:1;transform:none}
+  .x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--ink);cursor:pointer;font-size:1.2rem;transition:transform .4s}
+  .x:hover{transform:rotate(90deg)}
+  .sheet h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:2.2rem;line-height:1.1;margin:6px 0 4px}
+  .hint{color:var(--muted);font-size:.9rem;margin-bottom:22px}
+  .f{margin-bottom:16px}
+  .f label,.f .lbl{display:block;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--label);margin-bottom:8px}
+  .f input{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--border);background:var(--input);color:var(--ink);font:400 1rem Inter,sans-serif;outline:none;transition:border-color .3s,box-shadow .3s}
+  .f input::placeholder{color:var(--muted);opacity:.6}
+  .f input:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--g1)}
+  .f input.bad,.seg.bad{border-color:#d9604c}
+  .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--seg);border:1px solid var(--border);border-radius:14px;padding:5px}
+  .seg input{position:absolute;opacity:0;pointer-events:none}
+  .seg label{position:relative;z-index:1;margin:0;text-align:center;padding:12px 8px;cursor:pointer;font-size:.88rem;letter-spacing:.01em;text-transform:none;color:var(--muted);font-weight:500;transition:color .35s}
+  .pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:10px;background:linear-gradient(135deg,var(--btn1),var(--btn2));transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .3s;opacity:0}
+  .seg.has .pill{opacity:1}
+  .seg.no .pill{transform:translateX(100%)}
+  .seg.yes label[for=att-yes],.seg.no label[for=att-no]{color:var(--btn-ink)}
+  .guests{overflow:hidden;max-height:0;opacity:0;transition:max-height .6s cubic-bezier(.22,1,.36,1),opacity .4s}
+  .guests.show{max-height:160px;opacity:1}
+  .step{display:flex;align-items:center;justify-content:space-between;background:var(--input);border:1px solid var(--border);border-radius:14px;padding:8px}
+  .step button{width:44px;height:44px;border-radius:11px;border:1px solid var(--border);background:var(--seg);color:var(--accent);font-size:1.4rem;cursor:pointer}
+  .step button:active{transform:scale(.92)}
+  .step output{font-family:"Cormorant Garamond",serif;font-size:2rem;min-width:60px;text-align:center}
+  .step small{display:block;font-family:Inter;font-size:.7rem;color:var(--muted)}
+  .err{color:#d9604c;font-size:.82rem;min-height:1.2em;margin:4px 0 10px}
+  .sheet .btn{width:100%;--p:17px 26px}
+  .btn[disabled]{opacity:.7;pointer-events:none}
+  .spinner{width:16px;height:16px;border-radius:50%;border:2px solid rgba(127,127,127,.35);border-top-color:currentColor;animation:spin .8s linear infinite;display:none}
+  .btn.loading .spinner{display:inline-block}
+  .done{text-align:center;padding:16px 0 4px;display:none}
+  .done .tk{width:78px;height:78px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--btn1),var(--btn2));color:var(--btn-ink)}
+  .done path{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .8s .2s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .done p{color:var(--muted)}
+
+  .sticky{position:fixed;left:16px;right:16px;bottom:16px;z-index:15;display:none;transform:translateY(130%);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+  .sticky.show{transform:none}
+  .sticky .btn{width:100%;--p:16px}
+
+  @media (max-width:880px){
+    .hero{padding-top:92px}
+    .hero .wrap{grid-template-columns:1fr;gap:40px;text-align:center}
+    .hero .text{order:2}
+    .hero p.lead{margin-inline:auto}
+    .ctas{justify-content:center}
+    .quick{justify-content:center;gap:12px}.quick div{padding-left:10px;text-align:left}.quick b{font-size:1.05rem}.quick span{font-size:.6rem;letter-spacing:.16em}
+    .portrait{width:min(330px,82vw)}
+    .badge{left:-14px;width:96px;height:96px}
+    .cards{grid-template-columns:1fr}
+    section{padding:70px 0}
+    .sticky{display:block}
+    nav .rsvp-nav{display:none}
+    .pal-btn>span:not(.dots){display:none}.pal-btn{padding:0 10px}
+    footer{padding-bottom:110px}
+  }
+  @media (max-width:420px){.count{gap:8px}.count .u{padding:16px 4px;border-radius:14px}.badge{width:80px;height:80px;left:-8px;bottom:30px}.badge strong{font-size:1.5rem}.ctas .btn{--p:13px 20px}}
+  @media (max-width:340px){.quick b{font-size:.92rem}.quick{gap:8px}.ctas .btn{width:100%}}
+  /* phones held sideways: keep photo beside text */
+  @media (max-width:950px) and (orientation:landscape) and (max-height:520px){
+    .hero{min-height:auto;padding:80px 0 40px}
+    .hero .wrap{grid-template-columns:1fr auto;gap:32px;text-align:left}
+    .hero .text{order:0}.hero p.lead{margin-inline:0}.ctas,.quick{justify-content:flex-start}
+    .hero h1{font-size:3rem}
+    .portrait{width:calc(min(78svh,330px) * .75)}
+    .badge{width:72px;height:72px;left:-14px}.badge strong{font-size:1.3rem}
+    .sticky{left:auto;width:280px}
+  }
+  @media (min-width:1600px){.wrap{width:min(1240px,100% - 80px)}.portrait{width:460px}}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bgfx"></div><div class="grain"></div>
+<div id="curtain"><div>2026</div></div>
+<canvas id="sparkles"></canvas>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Class of 2026</a>
+    <div class="right">
+      <div class="pal" id="pal">
+        <button class="pal-btn" id="palBtn" aria-haspopup="true" aria-expanded="false" aria-label="Change colour theme">
+          <span class="dots" id="palDots"><i></i><i></i><i></i><i></i></span><span>Theme</span>
+        </button>
+        <div class="pal-menu" role="radiogroup" id="palMenu"></div>
+      </div>
+      <button class="btn sm rsvp-nav" data-rsvp>RSVP</button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="wrap">
+      <div class="text">
+        <div class="eyebrow rv">You're invited to celebrate</div>
+        <h1 class="rv d1">The <em>Graduate</em></h1>
+        <div class="name rv d2" id="gradName"></div>
+        <p class="lead rv d2">Years of hard work, late nights and big dreams — it all comes down to one walk across the stage. Come cheer him on and celebrate this milestone with us.</p>
+        <div class="ctas rv d3">
+          <button class="btn" data-rsvp>RSVP now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <a class="btn ghost" href="#details">View details</a>
+        </div>
+        <div class="quick rv d4">
+          <div><b>Sat, 12 Dec</b><span>2026</span></div>
+          <div><b>12:00 PM</b><span>Noon</span></div>
+          <div><b>UNT Stadium</b><span>Denton, TX</span></div>
+        </div>
+      </div>
+      <div class="portrait rv" id="portrait">
+        <div class="outline"></div>
+        <div class="frame"><img id="photo" src="graduate.webp" alt="The graduate" /></div>
+        <div class="badge">
+          <svg viewBox="0 0 112 112"><defs><path id="c" d="M56,56 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs>
+            <text font-size="8.5" letter-spacing="3" font-family="Inter" font-weight="600"><textPath href="#c">CLASS OF 2026 · GRADUATE · </textPath></text></svg>
+          <strong>'26</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="countdown">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="rule eyebrow">Counting down</div>
+        <h2>Until he <em>walks the stage</em></h2>
+      </div>
+      <div class="count rv d1" id="count">
+        <div class="u"><div class="n" id="cd-d">00</div><div class="l">Days</div></div>
+        <div class="u"><div class="n" id="cd-h">00</div><div class="l">Hours</div></div>
+        <div class="u"><div class="n" id="cd-m">00</div><div class="l">Minutes</div></div>
+        <div class="u"><div class="n" id="cd-s">00</div><div class="l">Seconds</div></div>
+      </div>
+      <div class="count-done" id="countDone">The big day is here 🎓</div>
+    </div>
+  </section>
+
+  <section id="details">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="rule eyebrow">The details</div>
+        <h2>Save the <em>date</em></h2>
+      </div>
+      <div class="cards">
+        <div class="card rv d1">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div>
+          <h3>When</h3>
+          <p class="big">Saturday,<br>12 December 2026</p>
+          <p class="sub">Mark your calendar</p>
+        </div>
+        <div class="card rv d2">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Time</h3>
+          <p class="big">12:00 PM<br>Noon</p>
+          <p class="sub">Central Time · please arrive a little early</p>
+        </div>
+        <div class="card rv d3">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+          <h3>Where</h3>
+          <p class="big">UNT Stadium</p>
+          <p class="sub">University of North Texas · Denton, Texas</p>
+          <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=DATCU+Stadium+University+of+North+Texas+Denton+TX">Get directions →</a>
+        </div>
+      </div>
+      <div class="note rv">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2 1.5-3 4-3 7h3"/></svg></div>
+        <div>
+          <h4>Lunch &amp; celebrations to follow</h4>
+          <p>The lunch venue and further plans will be shared with you on the day of graduation. Stay tuned!</p>
+        </div>
+      </div>
+      <div class="cal rv">
+        <a class="btn ghost sm" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn ghost sm" id="ics">Add to Apple / Outlook</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="rsvp-band" id="rsvp">
+    <div class="wrap">
+      <div class="box rv">
+        <div class="rule eyebrow">Kindly reply</div>
+        <h2>Will you <em>join us?</em></h2>
+        <p>Please let us know if you can make it so we can plan for everyone.</p>
+        <div class="ctas" style="justify-content:center">
+          <button class="btn" data-rsvp>RSVP now</button>
+          <a class="btn ghost wa" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Share on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>With love &amp; pride</b>
+    <p class="welcome">The Naik Family welcomes you all.</p>
+    <div class="promo">
+      <div>
+        <strong>Want a website like this?</strong>
+        <span>From custom AI solutions and algorithms to tailor-made business websites, Protonix AI builds it all.</span>
+      </div>
+      <a class="btn sm" href="https://protonix.tech" target="_blank" rel="noopener">Get in touch</a>
+    </div>
+    <p class="powered">Powered by <a href="https://protonix.tech" target="_blank" rel="noopener">Protonix AI Pvt. Ltd.</a></p>
+  </footer>
+</main>
+
+<div class="sticky" id="sticky"><button class="btn" data-rsvp>RSVP now</button></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
+    <button class="x" data-close aria-label="Close">×</button>
+    <form id="form" novalidate>
+      <div class="eyebrow">RSVP</div>
+      <h3 id="rsvpTitle">We'd love to see you</h3>
+      <p class="hint">Saturday, 12 December 2026 · 12:00 PM · UNT Stadium</p>
+      <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name" /></div>
+      <div class="f"><label for="phone">Contact number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+1 (___) ___-____" /></div>
+      <div class="f">
+        <span class="lbl">Will you attend?</span>
+        <div class="seg" id="seg">
+          <span class="pill"></span>
+          <input type="radio" id="att-yes" name="attending" value="Yes" /><label for="att-yes">Yes, I'll be there</label>
+          <input type="radio" id="att-no" name="attending" value="No" /><label for="att-no">Can't make it</label>
+        </div>
+      </div>
+      <div class="f guests" id="guestsWrap">
+        <span class="lbl">How many people are coming with you?</span>
+        <div class="step">
+          <button type="button" id="minus" aria-label="Fewer">−</button>
+          <output id="guests">0</output>
+          <button type="button" id="plus" aria-label="More">+</button>
+        </div>
+      </div>
+      <div class="err" id="err"></div>
+      <button class="btn" type="submit" id="submit"><span class="spinner"></span><span>Send RSVP</span></button>
+    </form>
+    <div class="done" id="done">
+      <div class="tk"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h3 id="doneTitle">Thank you!</h3>
+      <p id="doneMsg"></p>
+      <div class="ctas" style="justify-content:center;margin-top:22px"><a class="btn ghost sm wa" target="_blank" rel="noopener">Invite others on WhatsApp</a><button class="btn ghost sm" data-close>Close</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+/* ============ EDIT THESE ============ */
+const CONFIG = {
+  graduateName: "",          // e.g. "Rahul Desai" — leave "" to hide the name line
+  degree: "",                // e.g. "Bachelor of Science · University of North Texas"
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbyWlVdYN--UIIhBGFWERqyBXR-VxIk7BH8hhXsaYS13_aJdI_PDBaqujLffLmD6cYRM/exec",          // Google Apps Script Web App URL (see README)
+  defaultPalette: "sage",    // "sage" (recommended), "ivory", "midnight", "confetti"
+  showThemePicker: false,    // set false to lock the site to defaultPalette
+  eventStart: "2026-12-12T12:00:00-06:00",
+  eventEnd:   "2026-12-12T15:00:00-06:00",
+  maxGuests: 10
+};
+/* ==================================== */
+
+const PALETTES = [
+  {id:"sage",     name:"Sage & Gold", note:"Elegant, fresh — my pick", rec:true, c:["#f4f1ea","#4d6b57","#c29a52","#dfe7db"]},
+  {id:"ivory",    name:"Ivory",       note:"Subtle beige & soft gold",     c:["#fbf7f0","#a8803f","#f0d6cd","#efe3cd"]},
+  {id:"midnight", name:"Midnight",    note:"Dark green with gold",         c:["#0c1a15","#e2c68c","#2e5a46","#183a2c"]},
+  {id:"confetti", name:"Confetti",    note:"Bright & colourful",           c:["#fff7ef","#ef5b4c","#139a96","#ffd36e"]}
+];
+const THEME_COLOR = {sage:"#f4f1ea", ivory:"#fbf7f0", midnight:"#0c1a15", confetti:"#fff7ef"};
+const $ = s => document.querySelector(s);
+const root = document.documentElement;
+
+/* palette */
+let saved = null; try { saved = localStorage.getItem('grad-palette'); } catch(e){}
+let current = (CONFIG.showThemePicker && PALETTES.some(p => p.id === saved)) ? saved : CONFIG.defaultPalette;
+function applyPalette(id, animate){
+  if (animate){ root.classList.add('theming'); setTimeout(() => root.classList.remove('theming'), 800); }
+  current = id; root.dataset.palette = id;
+  document.querySelector('meta[name=theme-color]').content = THEME_COLOR[id];
+  const p = PALETTES.find(x => x.id === id);
+  document.querySelectorAll('#palDots i').forEach((d,i) => d.style.background = p.c[i]);
+  document.querySelectorAll('.opt').forEach(o => o.setAttribute('aria-checked', o.dataset.id === id));
+  try { localStorage.setItem('grad-palette', id); } catch(e){}
+  readSpark();
+}
+$('#palMenu').innerHTML = PALETTES.map(p => `
+  <button class="opt" role="radio" data-id="${p.id}" aria-checked="false">
+    <span class="sw">${p.c.slice(0,3).map(c => `<i style="background:${c}"></i>`).join('')}</span>
+    <span><b>${p.name}${p.rec ? '<span class="rec">Best</span>' : ''}</b><small>${p.note}</small></span>
+  </button>`).join('');
+const pal = $('#pal');
+if (!CONFIG.showThemePicker) pal.style.display = 'none';
+$('#palBtn').addEventListener('click', e => { e.stopPropagation(); const o = pal.classList.toggle('open'); $('#palBtn').setAttribute('aria-expanded', o); });
+document.querySelectorAll('.opt').forEach(o => o.addEventListener('click', () => { applyPalette(o.dataset.id, true); setTimeout(() => pal.classList.remove('open'), 250); }));
+document.addEventListener('click', e => { if (!pal.contains(e.target)) pal.classList.remove('open'); });
+
+/* name */
+if (CONFIG.graduateName || CONFIG.degree){
+  $('#gradName').innerHTML = '';
+  if (CONFIG.graduateName) $('#gradName').append(CONFIG.graduateName);
+  if (CONFIG.degree){ const s = document.createElement('span'); s.textContent = CONFIG.degree; $('#gradName').append(s); }
+  if (CONFIG.graduateName) document.title = CONFIG.graduateName + ' · Graduation 2026';
+}
+
+/* curtain + reveal */
+let revealed = false;
+function reveal(){
+  $('#curtain').classList.add('hide');
+  if (revealed) return; revealed = true;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+addEventListener('load', () => setTimeout(reveal, 450));
+setTimeout(reveal, 2500);
+
+/* scroll effects */
+const portrait = $('#portrait'), nav = $('#nav'), sticky = $('#sticky');
+let ticking = false;
+addEventListener('scroll', () => {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    const y = scrollY;
+    nav.classList.toggle('solid', y > 30);
+    sticky.classList.toggle('show', y > innerHeight * .6 && $('#rsvp').getBoundingClientRect().top > innerHeight);
+    if (y < innerHeight * 1.2) portrait.style.transform = `translateY(${y * .08}px)`;
+    ticking = false;
+  });
+}, {passive:true});
+
+/* countdown */
+const target = new Date(CONFIG.eventStart).getTime();
+const els = ['d','h','m','s'].map(k => $('#cd-' + k)); const prev = [];
+function tick(){
+  const diff = Math.max(0, target - Date.now());
+  if (!diff){ $('#count').style.display = 'none'; $('#countDone').style.display = 'block'; return; }
+  [Math.floor(diff/864e5), Math.floor(diff/36e5)%24, Math.floor(diff/6e4)%60, Math.floor(diff/1e3)%60].forEach((n,i) => {
+    const s = String(n).padStart(2,'0');
+    if (prev[i] !== s){ els[i].textContent = s; els[i].classList.remove('tick'); void els[i].offsetWidth; els[i].classList.add('tick'); prev[i] = s; }
+  });
+}
+tick(); setInterval(tick, 1000);
+
+/* calendar */
+const title = (CONFIG.graduateName ? CONFIG.graduateName + "'s " : '') + 'Graduation Ceremony';
+const loc = 'UNT Stadium (DATCU Stadium), University of North Texas, Denton, TX';
+const descr = 'Graduation ceremony at 12:00 PM. Lunch venue and further plans will be shared on the day of graduation.';
+const fmt = d => new Date(d).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+$('#gcal').href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${fmt(CONFIG.eventStart)}/${fmt(CONFIG.eventEnd)}&location=${encodeURIComponent(loc)}&details=${encodeURIComponent(descr)}`;
+$('#ics').onclick = () => {
+  const esc = t => t.replace(/,/g,'\\,');
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Graduation//EN','BEGIN:VEVENT','UID:grad-2026-12-12@invite','DTSTAMP:'+fmt(Date.now()),
+    'DTSTART:'+fmt(CONFIG.eventStart),'DTEND:'+fmt(CONFIG.eventEnd),'SUMMARY:'+title,'LOCATION:'+esc(loc),'DESCRIPTION:'+esc(descr),
+    'BEGIN:VALARM','TRIGGER:-PT3H','ACTION:DISPLAY','DESCRIPTION:Graduation today','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics], {type:'text/calendar'})); a.download = 'graduation.ics'; a.click();
+};
+
+/* WhatsApp share — uses this site's own address, with #rsvp so the form opens directly */
+const siteUrl = location.origin + location.pathname;
+const waText = `🎓 You're invited to a Graduation Ceremony!\n\n📅 Saturday, 12 December 2026\n⏰ 12:00 PM (Noon)\n📍 UNT Stadium, Denton, Texas\n🍽️ Lunch venue & further plans will be shared on the day.\n\nPlease RSVP here 👇\n${siteUrl}#rsvp`;
+document.querySelectorAll('.wa').forEach(a => a.href = 'https://wa.me/?text=' + encodeURIComponent(waText));
+
+/* modal */
+const modal = $('#modal');
+const openModal = () => { modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow = 'hidden'; };
+const closeModal = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow = ''; };
+document.querySelectorAll('[data-rsvp]').forEach(b => b.addEventListener('click', openModal));
+document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeModal));
+addEventListener('keydown', e => { if (e.key === 'Escape'){ closeModal(); pal.classList.remove('open'); } });
+/* links ending in #rsvp (or ?rsvp) open the RSVP form straight away */
+const wantsRsvp = () => location.hash === '#rsvp' || new URLSearchParams(location.search).has('rsvp');
+if (wantsRsvp()) setTimeout(openModal, 900);
+addEventListener('hashchange', () => { if (location.hash === '#rsvp') openModal(); });
+
+const seg = $('#seg'); let attending = null, guests = 0;
+document.querySelectorAll('input[name=attending]').forEach(r => r.addEventListener('change', () => {
+  attending = r.value; seg.className = 'seg has ' + (attending === 'Yes' ? 'yes' : 'no');
+  $('#guestsWrap').classList.toggle('show', attending === 'Yes');
+}));
+const renderGuests = () => { $('#guests').innerHTML = `${guests}<small>${guests === 0 ? 'just me' : 'total ' + (guests + 1) + ' people'}</small>`; };
+$('#plus').onclick = () => { if (guests < CONFIG.maxGuests){ guests++; renderGuests(); } };
+$('#minus').onclick = () => { if (guests > 0){ guests--; renderGuests(); } };
+renderGuests();
+
+$('#form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('#name').value.trim(), phone = $('#phone').value.trim(), err = $('#err');
+  const phoneOk = phone.replace(/\D/g,'').length >= 7;
+  $('#name').classList.toggle('bad', !name); $('#phone').classList.toggle('bad', !phoneOk); seg.classList.toggle('bad', !attending);
+  if (!name || !phoneOk || !attending){ err.textContent = 'Please fill in your name, a valid contact number, and whether you’ll attend.'; return; }
+  err.textContent = '';
+  const payload = { name, phone, attending, guests: attending === 'Yes' ? guests : 0, totalPeople: attending === 'Yes' ? guests + 1 : 0, submittedAt: new Date().toISOString() };
+  if (!CONFIG.rsvpEndpoint){ err.textContent = 'RSVP isn’t connected yet — the site owner needs to add the RSVP link (see README).'; return; }
+  const btn = $('#submit'); btn.classList.add('loading'); btn.disabled = true;
+  try {
+    await fetch(CONFIG.rsvpEndpoint, { method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload) });
+    $('#form').style.display = 'none'; $('#done').style.display = 'block';
+    const first = name.split(' ')[0];
+    if (attending === 'Yes'){
+      $('#doneTitle').textContent = `See you there, ${first}!`;
+      $('#doneMsg').textContent = `We've saved ${payload.totalPeople === 1 ? 'a spot for you' : payload.totalPeople + ' spots'}. Lunch details will be shared on graduation day.`;
+      burst();
+    } else {
+      $('#doneTitle').textContent = `We'll miss you, ${first}`;
+      $('#doneMsg').textContent = 'Thank you for letting us know. Your wishes mean a lot.';
+    }
+  } catch(x){ err.textContent = 'Something went wrong. Please check your connection and try again.'; }
+  finally { btn.classList.remove('loading'); btn.disabled = false; }
+});
+
+/* sparkles + confetti */
+const cv = $('#sparkles'), ctx = cv.getContext('2d');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W, H, dpr = Math.min(devicePixelRatio || 1, 2), spark = '162,124,60';
+const parts = [], conf = [];
+function readSpark(){ spark = getComputedStyle(root).getPropertyValue('--spark').trim() || spark; }
+function size(){ W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr; cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px'; }
+size(); addEventListener('resize', size);
+for (let i = 0; i < (innerWidth < 700 ? 26 : 50); i++) parts.push({x:Math.random(), y:Math.random(), r:Math.random()*1.6+.5, s:Math.random()*.00025+.00008, p:Math.random()*6.28});
+function burst(){
+  if (reduce) return;
+  const cs = getComputedStyle(root), cols = ['--btn1','--btn2','--accent','--label','--badge1'].map(v => cs.getPropertyValue(v).trim());
+  for (let i = 0; i < 140; i++) conf.push({x:W/2, y:H*.45, vx:(Math.random()-.5)*22*dpr, vy:(-Math.random()*20-6)*dpr, w:(Math.random()*6+4)*dpr, h:(Math.random()*4+2)*dpr, a:Math.random()*6.28, va:(Math.random()-.5)*.3, c:cols[i%5], life:1});
+}
+function loop(t){
+  ctx.clearRect(0,0,W,H);
+  if (!reduce) for (const p of parts){
+    p.y -= p.s; if (p.y < -.02){ p.y = 1.02; p.x = Math.random(); }
+    ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.r*dpr, 0, 6.28); ctx.fillStyle = `rgba(${spark},${.25 + .35*Math.sin(t*.0012 + p.p)})`; ctx.fill();
+  }
+  for (let i = conf.length - 1; i >= 0; i--){
+    const c = conf[i]; c.vy += .45*dpr; c.vx *= .985; c.x += c.vx; c.y += c.vy; c.a += c.va; c.life -= .006;
+    if (c.y > H + 40 || c.life <= 0){ conf.splice(i,1); continue; }
+    ctx.save(); ctx.translate(c.x,c.y); ctx.rotate(c.a); ctx.globalAlpha = Math.min(1, c.life*2); ctx.fillStyle = c.c; ctx.fillRect(-c.w/2,-c.h/2,c.w,c.h); ctx.restore();
+  }
+  requestAnimationFrame(loop);
+}
+applyPalette(current, false);
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
